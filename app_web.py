@@ -33,7 +33,7 @@ EXCEL_FILE = "liste changement2025-2026.xlsx"
 with st.expander("⚙️ Paramètres / Espace Administrateur"):
     mot_de_passe_saisi = st.text_input("Mot de passe administrateur", type="password")
     
-    if mot_de_passe_saisi == "102030Tn":
+    if mot_de_passe_saisi == "/102030Tn":
         st.success("Mode Administrateur activé ✅")
         uploaded_file = st.file_uploader("Mettre à jour le fichier Excel", type=["xlsx"])
         if uploaded_file is not None:
